@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Editor Section -->
+  <section id="editor" class="editor-container">
+    <div class="sidebar">
+      <button class="lang active">HTML</button>
+      <button class="lang">CSS</button>
+      <button class="lang">JS</button>
+    </div>
+
+    <!-- Editors -->
+    <div class="code-area">
+      <textarea id="htmlCode" placeholder="Write HTML here..."></textarea>
+      <textarea id="cssCode" placeholder="Write CSS here..."></textarea>
+      <textarea id="jsCode" placeholder="Write JS here..."></textarea>
+      <button id="runBtn">Run Code</button>
+    </div>
+
+    <!-- Output -->
+    <div class="output-area">
+      <h3>Output</h3>
+      <iframe id="output"></iframe>
+    </div>
+  </section>
+
+<script src="script.js"></script>
+</body>
+</html>
